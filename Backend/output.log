@@ -1,0 +1,160 @@
+◇ injected env (13) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Attempting to connect to MongoDB...
+Server is running on port 5001
+--- MongoDB Connection Error ---
+Message: C0980EF001000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 80
+
+Code: undefined
+Reason: {
+  "type": "ReplicaSetNoPrimary",
+  "servers": {
+    "ac-cv6vocw-shard-00-02.netjrds.mongodb.net:27017": {
+      "address": "ac-cv6vocw-shard-00-02.netjrds.mongodb.net:27017",
+      "type": "Unknown",
+      "hosts": [],
+      "passives": [],
+      "arbiters": [],
+      "tags": {},
+      "minWireVersion": 0,
+      "maxWireVersion": 0,
+      "roundTripTime": -1,
+      "minRoundTripTime": 0,
+      "lastUpdateTime": 6989,
+      "lastWriteDate": 0,
+      "error": {
+        "errorLabelSet": {},
+        "beforeHandshake": false
+      },
+      "topologyVersion": null,
+      "setName": null,
+      "setVersion": null,
+      "electionId": null,
+      "logicalSessionTimeoutMinutes": null,
+      "maxMessageSizeBytes": null,
+      "maxWriteBatchSize": null,
+      "maxBsonObjectSize": null,
+      "primary": null,
+      "me": null,
+      "$clusterTime": null,
+      "iscryptd": false
+    },
+    "ac-cv6vocw-shard-00-01.netjrds.mongodb.net:27017": {
+      "address": "ac-cv6vocw-shard-00-01.netjrds.mongodb.net:27017",
+      "type": "Unknown",
+      "hosts": [],
+      "passives": [],
+      "arbiters": [],
+      "tags": {},
+      "minWireVersion": 0,
+      "maxWireVersion": 0,
+      "roundTripTime": -1,
+      "minRoundTripTime": 0,
+      "lastUpdateTime": 6988,
+      "lastWriteDate": 0,
+      "error": {
+        "errorLabelSet": {},
+        "beforeHandshake": false
+      },
+      "topologyVersion": null,
+      "setName": null,
+      "setVersion": null,
+      "electionId": null,
+      "logicalSessionTimeoutMinutes": null,
+      "maxMessageSizeBytes": null,
+      "maxWriteBatchSize": null,
+      "maxBsonObjectSize": null,
+      "primary": null,
+      "me": null,
+      "$clusterTime": null,
+      "iscryptd": false
+    },
+    "ac-cv6vocw-shard-00-00.netjrds.mongodb.net:27017": {
+      "address": "ac-cv6vocw-shard-00-00.netjrds.mongodb.net:27017",
+      "type": "RSSecondary",
+      "hosts": [
+        "ac-cv6vocw-shard-00-00.netjrds.mongodb.net:27017",
+        "ac-cv6vocw-shard-00-01.netjrds.mongodb.net:27017",
+        "ac-cv6vocw-shard-00-02.netjrds.mongodb.net:27017"
+      ],
+      "passives": [],
+      "arbiters": [],
+      "tags": {
+        "region": "AP_SOUTH_1",
+        "provider": "AWS",
+        "workloadType": "OPERATIONAL",
+        "availabilityZone": "aps1-az1",
+        "diskState": "READY",
+        "cacheState": "READY",
+        "nodeType": "ELECTABLE"
+      },
+      "minWireVersion": 0,
+      "maxWireVersion": 25,
+      "roundTripTime": 33,
+      "minRoundTripTime": 0,
+      "lastUpdateTime": 2540,
+      "lastWriteDate": {
+        "$date": "2026-04-23T05:21:51Z"
+      },
+      "error": null,
+      "topologyVersion": {
+        "processId": {
+          "$oid": "69d01e6f5a59424d6c55ea4f"
+        },
+        "counter": 5
+      },
+      "setName": "atlas-677nj9-shard-0",
+      "setVersion": 306,
+      "electionId": null,
+      "logicalSessionTimeoutMinutes": 30,
+      "maxMessageSizeBytes": 48000000,
+      "maxWriteBatchSize": 100000,
+      "maxBsonObjectSize": 16777216,
+      "primary": "ac-cv6vocw-shard-00-02.netjrds.mongodb.net:27017",
+      "me": "ac-cv6vocw-shard-00-00.netjrds.mongodb.net:27017",
+      "$clusterTime": {
+        "clusterTime": {
+          "$timestamp": {
+            "t": 1776921711,
+            "i": 9
+          }
+        },
+        "signature": {
+          "hash": {
+            "0": 7,
+            "1": 239,
+            "2": 215,
+            "3": 234,
+            "4": 111,
+            "5": 146,
+            "6": 117,
+            "7": 17,
+            "8": 50,
+            "9": 91,
+            "10": 136,
+            "11": 19,
+            "12": 26,
+            "13": 150,
+            "14": 48,
+            "15": 94,
+            "16": 106,
+            "17": 186,
+            "18": 52,
+            "19": 39
+          },
+          "keyId": 7591999155522765000
+        }
+      },
+      "iscryptd": false
+    }
+  },
+  "stale": false,
+  "compatible": true,
+  "heartbeatFrequencyMS": 10000,
+  "localThresholdMS": 15,
+  "setName": "atlas-677nj9-shard-0",
+  "maxElectionId": null,
+  "maxSetVersion": null,
+  "commonWireVersion": 25,
+  "logicalSessionTimeoutMinutes": 30
+}
+--------------------------------

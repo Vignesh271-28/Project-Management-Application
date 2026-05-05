@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary-color, #3b82f6);
+  --color-secondary: #64748b;
+  --color-accent: var(--accent-color, #f59e0b);
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-info: #0ea5e9;
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  font-size: 14px; /* Scales down the entire UI by reducing the base rem size from 16px to 14px */
+}
+
+:root {
+  --primary-color: #3b82f6;
+  --sidebar-bg: #1e293b;
+  --ui-bg: #0f172a;
+  --card-bg: #1e293b;
+  --border-color: #334155;
+  --text-primary: rgba(255, 255, 255, 0.87);
+  --text-secondary: #94a3b8;
+  
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark light;
+  color: var(--text-primary);
+  background-color: var(--ui-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--ui-bg);
+  color: var(--text-primary);
+}
+
+#root {
+  width: 100%;
+}
+
+/* Scrollbar hide utility for horizontal scrollable tabs/filters */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Prevent horizontal overflow on mobile */
+html, body {
+  overflow-x: hidden;
+}
+/* Ensure date input calendar icon is always visible and dark */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+  cursor: pointer;
+  filter: invert(1);
+}
