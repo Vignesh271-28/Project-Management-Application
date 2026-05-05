@@ -134,10 +134,10 @@ const ProjectModal = ({ isOpen, onClose, onCreate, onUpdate, editProject = null 
                   className="w-full border px-4 py-3 rounded-md focus:ring-2 focus:ring-primary outline-none transition-all"
                   style={{ backgroundColor: 'var(--ui-bg)', borderColor: 'var(--border-color)', color: 'var(--text-primary)' }}
                 >
-                  <option value="planning">📅 Planning</option>
-                  <option value="active">⚡ Active</option>
-                  <option value="on-hold">⏸️ On Hold</option>
-                  <option value="completed">✅ Completed</option>
+                  <option value="planning">Planning</option>
+                  <option value="active">Active</option>
+                  <option value="on-hold">On Hold</option>
+                  <option value="completed">Completed</option>
                 </select>
               </div>
 
